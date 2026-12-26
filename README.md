@@ -16,20 +16,16 @@ The look of [l33t.ing](https://www.l33t.ing/) as one stylesheet and one small sc
 </script>
 ```
 
-A linked page picks up every change made here straight away. To stay on one version, copy `l33t.css`, `l33t.js` and `fonts/` into the project instead.
+A linked page picks up every change made here within about ten minutes.
 
-**A project with a build step,** or a security policy that only allows its own files, like l33t.ing:
-
-```sh
-npm install github:nodepec/l33t-ui
-```
+**A project with a build step,** or a security policy that only allows its own files, like l33t.ing: copy `l33t.css`, `l33t.js`, `l33t.d.ts` and `fonts/` into it, for example as `src/l33t-ui/`. The copy stays as it is until you replace it.
 
 ```css
-@import 'l33t-ui/l33t.css';
+@import './l33t-ui/l33t.css';
 ```
 
 ```js
-import { start, toast } from 'l33t-ui';
+import { start, toast } from './l33t-ui/l33t.js';
 ```
 
 ## Styles
