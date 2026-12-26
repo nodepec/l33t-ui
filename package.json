@@ -1,0 +1,13 @@
+{
+  "name": "l33t-ui",
+  "version": "1.0.0",
+  "description": "The look of l33t.ing as one stylesheet and one small script.",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": { "types": "./l33t.d.ts", "default": "./l33t.js" },
+    "./l33t.css": "./l33t.css"
+  },
+  "sideEffects": ["*.css"],
+  "scripts": { "test": "node --test" }
+}

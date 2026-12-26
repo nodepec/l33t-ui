@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>l33t-ui</title>
+  <meta name="description" content="The look of l33t.ing as one stylesheet and one small script.">
+  <meta name="theme-color" content="#04060b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%231a5ff0' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23fff' d='M1 1h2v6H1zM4 5h3v2H4z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="l33t.css">
+  <link rel="stylesheet" href="examples.css">
+  <script type="module" src="examples.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#workspace">Skip to content</a>
+
+<div class="app">
+  <header class="bar">
+    <nav class="tabs" aria-label="Pages">
+      <h1><a class="tab" href="./" aria-current="page">l33t-ui</a></h1>
+      <a class="tab" href="https://github.com/nodepec/l33t-ui">source</a>
+      <a class="tab" href="https://www.l33t.ing/">l33t.ing</a>
+    </nav>
+    <div class="bar-tools">
+      <button type="button" data-toggle="motion">effects <span>on</span></button>
+      <button type="button" data-open="palette" aria-label="Open command palette"><kbd>ctrl k</kbd><span class="touch-label">menu</span></button>
+    </div>
+  </header>
+
+  <main class="workspace" id="workspace" tabindex="-1">
+    <section class="part band intro" id="start">
+      <h2 class="sr-only">Start</h2>
+      <p class="display" aria-hidden="true">l33t-ui</p>
+      <p class="tagline">The look of l33t.ing, ready to reuse.</p>
+      <p class="lead">One stylesheet and one small script. No build step. Scroll down, and the panel shows the code for each part.</p>
+      <script type="text/plain">
+&lt;link rel="stylesheet" href="https://nodepec.github.io/l33t-ui/l33t.css">
+
+&lt;script type="module">
+  import { start } from 'https://nodepec.github.io/l33t-ui/l33t.js';
+  start();
+&lt;/script>
+      </script>
+    </section>
+
+    <section class="part band" id="page">
+      <h2 class="subtitle">Page</h2>
+      <p class="muted">A bar, a scrolling workspace and a blue panel, like this page. Leave the panel out if you don’t need it. On small screens a <code>.sheet</code> panel folds down to its bar.</p>
+      <script type="text/plain">
+&lt;div class="app">
+  &lt;header class="bar">
+    &lt;nav class="tabs">
+      &lt;a class="tab" href="./" aria-current="page">home&lt;/a>
+      &lt;a class="tab" href="about.html">about&lt;/a>
+    &lt;/nav>
+    &lt;div class="bar-tools">
+      &lt;button data-toggle="motion">effects &lt;span>on&lt;/span>&lt;/button>
+    &lt;/div>
+  &lt;/header>
+
+  &lt;main class="workspace">&lt;/main>
+
+  &lt;aside class="panel sheet">
+    &lt;div class="panel-bar">
+      &lt;button class="sheet-toggle">notes&lt;/button>
+    &lt;/div>
+    &lt;div class="panel-body">&lt;/div>
+    &lt;div class="panel-foot">&lt;/div>
+  &lt;/aside>
+&lt;/div>
+      </script>
+    </section>
+
+    <section class="part band" id="text">
+      <h2 class="subtitle">Text</h2>
+      <div class="example">
+        <h3 class="title">Stuff I’ve made</h3>
+        <p class="tagline">web / ctf / cyber security</p>
+        <p class="lead">Encryption puzzles told as a story.</p>
+        <p class="muted small">Last changed in December.</p>
+      </div>
+    </section>
+
+    <section class="part band" id="buttons">
+      <h2 class="subtitle">Buttons</h2>
+      <div class="example">
+        <div class="actions">
+          <a class="button" href="#buttons">Open the first case</a>
+          <button class="outline" type="button">Show a hint</button>
+          <a class="text-link" href="#buttons">Source</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="part band" id="backgrounds">
+      <h2 class="subtitle">Backgrounds</h2>
+      <p class="muted">The same buttons and text change to suit what is behind them.</p>
+      <div class="example">
+        <div class="band bright">
+          <h3 class="subtitle">The Challenges</h3>
+          <p>Two open cases and a notebook.</p>
+          <div class="actions">
+            <button class="button" type="button">Play</button>
+            <button class="outline" type="button">Notes</button>
+          </div>
+        </div>
+        <div class="band deep">
+          <h3 class="subtitle">What I use</h3>
+          <p class="muted">Languages and tools.</p>
+          <div class="actions">
+            <button class="button" type="button">See all</button>
+            <button class="outline" type="button">Notes</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="part band" id="lists">
+      <h2 class="subtitle">Lists</h2>
+      <div class="example">
+        <div class="split">
+          <ul class="rows">
+            <li>ParticleJS <span class="muted">canvas engine</span></li>
+            <li>Python tools <span class="muted">keys and hashing</span></li>
+            <li>Pecan+ solutions <span class="muted">2022 to 2026</span></li>
+          </ul>
+          <dl class="facts">
+            <div><dt>Handle</dt><dd>nodepec</dd></div>
+            <div><dt>Based in</dt><dd>Perth, Australia</dd></div>
+            <div><dt>Status</dt><dd>learning + building</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="part band" id="prose">
+      <h2 class="subtitle">Long text</h2>
+      <p class="muted">For write-ups. Nothing inside needs a class.</p>
+      <div class="example">
+        <article class="prose">
+          <p>The padding gives it away: <code>Zmxh</code> is <em>base64</em>.</p>
+          <ol>
+            <li>Decode it.</li>
+            <li>Check the <a href="#prose">first four letters</a>.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="part band" id="controls">
+      <h2 class="subtitle">Controls</h2>
+      <p class="muted">Plain form elements, so keyboards and screen readers already understand them. Each slider writes its own value.</p>
+      <div class="example">
+        <form class="band deep">
+          <fieldset>
+            <legend>Pointer</legend>
+            <div class="choices">
+              <label><input type="radio" name="mode" checked>attract</label>
+              <label><input type="radio" name="mode">repel</label>
+              <label><input type="radio" name="mode">vortex</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Particles</legend>
+            <label class="slider">Life <input type="range" min="1" max="12" value="4" data-unit="s"> <output></output></label>
+            <label class="slider">Size <input type="range" min="1" max="80" value="34"> <output></output></label>
+          </fieldset>
+          <label class="check"><input type="checkbox" checked> Trails</label>
+        </form>
+      </div>
+    </section>
+
+    <section class="part band" id="fields">
+      <h2 class="subtitle">Text fields</h2>
+      <div class="example">
+        <form class="band deep">
+          <label class="text-field">Key <input autocomplete="off" placeholder="A word you have seen before"></label>
+          <label class="text-field">Ciphertext <textarea rows="3"></textarea></label>
+          <p class="error">That is not valid base64.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="part band" id="tabs">
+      <h2 class="subtitle">Tabs</h2>
+      <div class="example">
+        <div class="tabs" id="bench" role="tablist" aria-label="Workbench">
+          <button class="tab" type="button" role="tab" id="notes-tab" aria-controls="notes">notebook</button>
+          <button class="tab" type="button" role="tab" id="tools-tab" aria-controls="tools">cipher tools</button>
+        </div>
+        <div id="notes" role="tabpanel" aria-labelledby="notes-tab">Every record has its own page.</div>
+        <div id="tools" role="tabpanel" aria-labelledby="tools-tab">Base64, hex, ROT13 and XOR.</div>
+      </div>
+      <script type="text/plain">
+import { $, tabs } from './l33t.js';
+
+tabs($('#bench')).show('notes-tab');
+      </script>
+    </section>
+
+    <section class="part band" id="messages">
+      <h2 class="subtitle">Messages and menu</h2>
+      <p class="muted">Neither needs any markup. The script adds it.</p>
+      <div class="actions">
+        <button class="outline" type="button" id="say">Show a message</button>
+        <button class="outline" type="button" data-open="palette">Open the menu</button>
+      </div>
+      <script type="text/plain">
+import { toast, palette, copy } from './l33t.js';
+
+toast('Notebook exported.');
+copy('nodepec', 'Copied nodepec.');
+
+// Opens with Ctrl K, or from any
+// &lt;button data-open="palette">
+palette([
+  {
+    title: 'About',
+    detail: 'page',
+    keywords: 'contact links',
+    select: () => location.assign('about.html'),
+  },
+]);
+      </script>
+    </section>
+
+    <section class="part band" id="themes">
+      <h2 class="subtitle">Themes</h2>
+      <p class="muted">Saved in the visitor’s browser, along with the effects setting. Effects start off if their system asks for less motion.</p>
+      <div class="choices" id="theme-choices" role="group" aria-label="Theme"></div>
+      <script type="text/plain">
+import { look, token } from './l33t.js';
+
+look.theme = 'ice';   // blue, cobalt or ice
+look.motion = false;
+
+// For a canvas, which has to redraw itself.
+look.onChange(() => draw(token('accent')));
+      </script>
+    </section>
+  </main>
+
+  <aside class="panel sheet" id="code" aria-label="Code">
+    <div class="panel-bar">
+      <button type="button" class="sheet-toggle" aria-expanded="false" aria-controls="code-body">code: <span id="code-name">Start</span></button>
+      <button type="button" id="code-copy">copy</button>
+    </div>
+    <div class="panel-body" id="code-body" tabindex="0" role="region" aria-labelledby="code-name"><pre class="code" id="code-text"></pre></div>
+  </aside>
+</div>
+</body>
+</html>

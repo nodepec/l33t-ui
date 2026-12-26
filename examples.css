@@ -1,0 +1,13 @@
+/* Spacing for the example page only. */
+.part + .part { border-top: 1px solid var(--line); }
+.part > .muted { max-width: 62ch; margin-top: 6px; }
+.part > :is(.example, .actions, .choices) { margin-top: 22px; }
+.part:last-child { min-height: 50cqb; padding-bottom: 80px; }
+.intro { padding-top: clamp(60px, 14cqi, 150px); }
+.intro .tagline { margin-top: 18px; }
+.intro .lead { margin-top: 6px; }
+.example > * + *, .example form > * + *, .example .bright > * + *, .example .deep > * + * { margin-top: 14px; }
+.example > .band + .band { margin-top: 0; }
+.panel-body { padding-top: 10px; }
+/* Still in the menu, where there is room for it. */
+@media (max-width: 480px) { .bar-tools [data-toggle='motion'] { display: none; } }
